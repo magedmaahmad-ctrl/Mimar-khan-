@@ -2,6 +2,7 @@ import { Component, lazy, Suspense, type ReactNode } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { HashRouter, Routes, Route, useLocation } from "react-router-dom";
 import Layout from "./components/Layout";
+import NewYearPopup from "./components/NewYearPopup";
 import Home from "./pages/Home";
 import { useScrollAnimations } from "./hooks/useScrollAnimations";
 import useScrollToTop from "./hooks/useScrollToTop";
@@ -89,6 +90,7 @@ const App = () => (
     <AppErrorBoundary>
       <Toaster />
       <AppContent />
+      <NewYearPopup />
     </AppErrorBoundary>
   </HashRouter>
 );
